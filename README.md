@@ -15,7 +15,7 @@
   <br />
 
   <!-- Dynamic Typing Effect Headline -->
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/AbdulMoizButt-Dev">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Computer+Science+%7C+Systems+Engineering;C%2B%2B+Core+Development+%26+Algorithms;Backend+Architecture+%26+Automation+Tooling" alt="Typing SVG" />
   </a>
 

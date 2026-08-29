@@ -1,21 +1,28 @@
-# Hi there, I'm Abdul Moiz Butt 👋
+<div align="center">
+  <h1>Abdul Moiz Butt</h1>
+  <p><strong>Computer Science Student | Software & Systems Developer</strong></p>
+  
+  <a href="mailto:abdulmoizbutt.official@gmail.com">
+    <img src="https://img.shields.io/badge/Email-abdulmoizbutt.official%40gmail.com-0078D4?style=flat-square&logo=microsoftoutlook&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/AbdulMoizButt-Dev">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</div>
 
-I am a Computer Science student focused on C++ programming, Python automation, and software engineering.
-
----
-
-### 🛠️ Languages & Tools
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-### 🎯 Current Focus
-- Building strong fundamentals in Data Structures & Algorithms with C++
-- Developing backend applications and utility scripts
+<br />
 
 ---
 
-### 📫 Connect with Me
-- **Email:** abdulmoizbutt.official@gmail.com
+### 💻 About Me
+
+```c++
+#include <iostream>
+
+class Developer {
+public:
+    std::string name = "Abdul Moiz Butt";
+    std::string role = "Computer Science Student";
+    std::string coreFocus = "Systems Programming, C++, & Backend Architecture";
+    std::string currentGoal = "Mastering Algorithms & Building Scalable Software";
+};
